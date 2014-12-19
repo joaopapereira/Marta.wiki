@@ -41,6 +41,12 @@ The Interface to change information is also REST and will allow the client to sc
     Given The Master is running
     When Agent sent request
     Then Tell Agent to register again
+**Scenario 2.6:** Agent send information
+
+    Given The Master is running
+    When Agent sent request
+    Then Save information provided
+    And  Inform Agent that the information was saved
 ## User handling
 ### Scenario 1: Master stop
 ### Scenario 2: Master running
