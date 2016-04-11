@@ -48,5 +48,9 @@ The Interface to change information is also REST and will allow the client to sc
     Then Save information provided
     And  Inform Agent that the information was saved
 ## User handling
-### Scenario 1: Master stop
-### Scenario 2: Master running
+### Scenario 1: User stop Master
+
+    Given The Master is running
+    When User stop master
+    Then the Agents will keep running and executing tasks
+### Scenario 2: User start Master
